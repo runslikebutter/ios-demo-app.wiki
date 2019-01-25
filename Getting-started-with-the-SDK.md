@@ -107,7 +107,7 @@ Once you executed preview call, you can get it's info using `BMXCall.shared.acti
 
 **3. Answer call**
 
-Before mic/speaker/camera enabling you have to answer the call.
+Before mic/camera enabling you have to answer the call.
 
 ```
 BMXCall.shared.answerCall()
