@@ -1,0 +1,132 @@
+## Prerequisites
+
+Before you install the SDK:
+1. Get `ClientID` and `SecretID` from the ButterflyMX development team.
+
+## Initialization
+
+**1. Initialize the SDK each time the app starts.**
+
+```
+let auth = BMXAuthProvider(secret: "secret id", clientID: "client id")
+let env = BMXEnvironment(backendEnvironment: .development)
+
+BMXCore.shared.configure(withEnvironment: env, andAuthProvider: auth)
+```
+
+The parameters passed here are `BMXAuthProvider` and `BMXEnvironment` objects, which should include the secret id, client id, and the environment (development or production).
+
+**2. Once the SDK is initialized and configured, you will want to connect call push notifications.**
+
+```
+BMXCall.shared.notificationsDelegate = self
+BMXCore.shared.registerPushNotification()
+```
+
+Also you need to conform BMXCallNotificationsDelegate to get callbacks functionality.
+```
+extension AppDelegate: BMXCallNotificationsDelegate {
+    func callReceived(_ call: Call) {
+        // call is received, now you can preview call using `BMXCall.shared.previewCall` and `call.guid`
+    }
+
+    func callCanceled(_ call: Call, reason: CallCancelReason) {
+       // call is canceled
+    }
+}
+```
+
+## SDK capabilities
+
+### User
+
+**1. Login an user**
+```
+BMXCore.shared.loginUser(email: email, password: password) { result in
+    switch result {
+    case .error(let error):
+        break
+    case .success(let user):
+        break
+    }
+}
+```
+
+Once user is logged in, you can fetch user's info using `BMXUser.shared.getUser()` method, otherwise it will return `nil`.
+
+**2. Logout an user**
+```
+BMXCore.shared.logoutUser()
+```
+
+### Calls
+
+**1. Preview call**
+
+Starts the video preview of a call, so then you can answer or decline it.
+```
+BMXCall.shared.previewCall(callGuid)
+```
+The argument `callGuid` is a guid of a call you want to preview, usually it's a guid of a call received in BMXCallNotificationsDelegate's callback `callReceived`.
+
+_**NOTE:**_ To be able to see video preview, you need to conform `BMXCallDelegate` protocol using `BMXCall.shared.delegate`
+
+Example:
+```
+extension IncomingCallViewController: BMXCallDelegate {
+    func incomingVideoStarted(video: UIView) {
+        self.incomingView = video
+    }
+
+    func outgoingVideoStarted(video: UIView) -> UIView? {
+        self.selfVideoView.addSubview(video)
+        return self.selfVideoView
+    }
+
+    func callEnded(_ call: Call) {
+        self.dismiss(animated: true, completion: nil)
+    }
+}
+```
+
+**2. Get current call info**
+
+Once you executed preview call, you can get it's info using `BMXCall.shared.activeCall` property.
+
+**3. Answer call**
+
+```
+BMXCall.shared.answerCall()
+```
+
+**4. Decline  call**
+
+```
+BMXCall.shared.declineCall()
+```
+
+**5. Hangup call**
+
+```
+BMXCall.shared.hangupCall()
+```
+
+**6. Open door**
+
+```
+BMXCall.shared.openDoor()
+```
+
+**7. Mute/unmute microphone**
+
+```
+BMXCall.shared.muteMic()
+BMXCall.shared.unmuteMic()
+```
+
+**8. Disable/enable camera**
+
+```
+BMXCall.shared.hideOutgoingVideo()
+BMXCall.shared.showOutgoingVideo()
+```
