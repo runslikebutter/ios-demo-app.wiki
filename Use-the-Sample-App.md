@@ -1,7 +1,7 @@
 To become familiar with the ButterflyMX iOS SDK, review our demo app with basic functionality implemented.
 
 ## To get started with the sample app
-1. Have ButterflyMX account with ClientID and SecretID
+1. Get ClientID and SecretID from the ButterflyMX development team.
 
 ## Use the Sample App
 1. Download the sample app from the current repository
