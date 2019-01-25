@@ -1,6 +1,10 @@
-To become familiar with the SDK you can review our demo app with basic functionality implemented.
+To become familiar with the ButterflyMX iOS SDK, review our demo app with basic functionality implemented.
 
-1. Download the sample app
+## To get started with the sample app
+1. Have ButterflyMX account with ClientID and SecretID
+
+## Use the Sample App
+1. Download the sample app from the current repository
 2. Run `pod install` from the project folder
 3. Open `ButterflyMX Demo.xcworkspace`
 4. Select `ButterflyMX Demo` project and set your bundle identifier
