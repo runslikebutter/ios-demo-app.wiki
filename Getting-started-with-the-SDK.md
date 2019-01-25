@@ -5,7 +5,9 @@ Before you install the SDK:
 
 ## Initialization
 
-**1. Initialize the SDK each time the app starts.**
+**1. Import ButterflyMXSDK**
+
+**2. Initialize the SDK each time the app starts.**
 
 ```
 let auth = BMXAuthProvider(secret: "secret id", clientID: "client id")
@@ -16,7 +18,7 @@ BMXCore.shared.configure(withEnvironment: env, andAuthProvider: auth)
 
 The parameters passed here are `BMXAuthProvider` and `BMXEnvironment` objects, which should include the secret id, client id, and the environment (development or production).
 
-**2. Once the SDK is initialized and configured, you will want to connect call push notifications.**
+**3. Once the SDK is initialized and configured, you will want to connect call push notifications.**
 
 ```
 BMXCall.shared.notificationsDelegate = self
