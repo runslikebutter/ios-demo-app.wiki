@@ -9,5 +9,7 @@ To become familiar with the ButterflyMX iOS SDK, review our demo app with basic 
 3. Open `ButterflyMX Demo.xcworkspace`
 4. Select `ButterflyMX Demo` project and set your bundle identifier
 5. In AppDelegate.swift replace `secret` and `clientID` with your ids:
-``` let auth = BMXAuthProvider(secret: "your secret id", clientID: "your client id")```
+```
+let auth = BMXAuthProvider(secret: "your secret id", clientID: "your client id")
+```
 6. Run the project!
