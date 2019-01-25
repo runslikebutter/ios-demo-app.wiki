@@ -1,3 +1,5 @@
+To become familiar with the SDK you can review our demo app with basic functionality implemented.
+
 1. Download the sample app
 2. Run `pod install` from the project folder
 3. Open `ButterflyMX Demo.xcworkspace`
