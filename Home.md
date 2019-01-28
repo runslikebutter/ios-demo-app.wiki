@@ -1,6 +1,6 @@
-# Using the ButterflyMX SDK
+# Using the ButterflyMX iOS SDK
 
-The ButterflyMX SDK enables third-party partners to integrate ButterflyMX's Smart Intercom Solution in their app. You can create fully customized, branded apps that enable a voice or video chat with visitors for seamless guests access using ButterflyMX touch screen.
+The ButterflyMX iOS SDK enables third-party partners to integrate ButterflyMX's Smart Intercom Solution in their app. You can create fully customized, branded apps that enable a voice or video chat with visitors for seamless guests access using ButterflyMX touch screen.
 
 ## Get started with iOS sample apps
 Get started by downloading our iOS sample app:
