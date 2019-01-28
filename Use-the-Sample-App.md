@@ -12,4 +12,8 @@ To become familiar with the ButterflyMX iOS SDK, review our demo app with basic 
 ```
 let auth = BMXAuthProvider(secret: "your secret id", clientID: "your client id")
 ```
-6. Run the project!
+6. Setup the environment using BMXEnvironment objects (development or production).
+```
+let env = BMXEnvironment(backendEnvironment: .development)
+```
+7. Run the project!
