@@ -2,8 +2,8 @@
 
 Before you install the SDK:
 1. Create your App ID
-2. Generate and provide us with your 
-1. Get `ClientID` and `SecretID` from the ButterflyMX development team.
+2. Generate and provide the ButterflyMX development team with your VoIP Services Certificate ([how to configure VoIP Push Notifications](https://developer.apple.com/library/archive/documentation/Performance/Conceptual/EnergyGuide-iOS/OptimizeVoIP.html))
+3. Get `ClientID` and `SecretID` from the ButterflyMX development team
 
 ## Installation
 
