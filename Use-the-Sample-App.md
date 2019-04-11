@@ -1,7 +1,9 @@
 To become familiar with the ButterflyMX iOS SDK, review our demo app with basic functionality implemented.
 
 ## To get started with the sample app
-1. Get ClientID and SecretID from the ButterflyMX development team.
+1. Update the bundle identifier of the demo target
+2. Provide the ButterflyMX development team with your VoIP Services Certificate ([how to configure VoIP Push Notifications](https://developer.apple.com/library/archive/documentation/Performance/Conceptual/EnergyGuide-iOS/OptimizeVoIP.html))
+3. Get `ClientID` and `SecretID` from the ButterflyMX development team
 
 ## Use the Sample App
 1. Download the sample app from the current repository
