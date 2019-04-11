@@ -1,6 +1,8 @@
 ## Prerequisites
 
 Before you install the SDK:
+1. Create your App ID
+2. Generate and provide us with your 
 1. Get `ClientID` and `SecretID` from the ButterflyMX development team.
 
 ## Installation
@@ -34,7 +36,7 @@ The parameters passed here are `BMXAuthProvider` and `BMXEnvironment` objects, w
 BMXCall.shared.notificationsDelegate = self
 ```
 
-The SDK is configured to receive push notifications, so you do not need to do that in your app, but if you want to handle pushes on your side just implement PKPushRegistryDelegate protocol and in a method `pushRegistry(_:didReceiveIncomingPushWith:for:)` call `BMXCore.shared.pushRegistry(_:didReceiveIncomingPushWith:for:)`.
+The SDK is configured to receive push notifications, so you do not need to do that in your app, but if you want to handle pushes on your side just implement PKPushRegistryDelegate protocol and in a method `pushRegistry(_:didReceiveIncomingPushWith:for:)` call `BMXCore.shared.pushRegistry(_:didReceiveIncomingPushWith:for:)` ([how to configure VoIP Push Notifications](https://developer.apple.com/library/archive/documentation/Performance/Conceptual/EnergyGuide-iOS/OptimizeVoIP.html)).
 
 Also you need to conform BMXCallNotificationsDelegate to get callbacks functionality.
 ```
