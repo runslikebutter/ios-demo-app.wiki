@@ -32,8 +32,9 @@ The parameters passed here are `BMXAuthProvider` and `BMXEnvironment` objects, w
 
 ```
 BMXCall.shared.notificationsDelegate = self
-BMXCore.shared.registerPushNotification()
 ```
+
+The SDK is configured to receive push notifications, so you do not need to do that in your app, but if you want to handle pushes on your side just implement PKPushRegistryDelegate protocol and in a method `pushRegistry(_:didReceiveIncomingPushWith:for:)` call `BMXCore.shared.pushRegistry(_:didReceiveIncomingPushWith:for:)`.
 
 Also you need to conform BMXCallNotificationsDelegate to get callbacks functionality.
 ```
