@@ -12,12 +12,13 @@ Before you install the SDK:
 CocoaPods is a dependency manager for Cocoa projects. For usage and installation instructions, visit their website. To integrate ButterflyMX into your Xcode project using CocoaPods, specify it in your Podfile:
 
 ```
-pod 'ButterflyMX'
+pod 'BMXCore'
+pod 'BMXCall'
 ```
 
 ## Initialization
 
-**1. Import ButterflyMXSDK**
+**1. Import BMXCore and BMXCall**
 
 **2. Initialize the SDK each time the app starts.**
 
