@@ -31,13 +31,13 @@ BMXCore.shared.configure(withEnvironment: env, andAuthProvider: auth)
 
 The parameters passed here are `BMXAuthProvider` and `BMXEnvironment` objects, which should include the secret id, client id, and the environment (development or production).
 
-**3. Once the SDK is initialized and configured, you will want to connect call push notifications.**
+**3. Once the SDK is initialized and configured, you will want to configure call push notifications.**
 
 ```
 BMXCall.shared.notificationsDelegate = self
 ```
 
-The SDK is configured to receive push notifications, so you do not need to do that in your app, but if you want to handle pushes on your side just implement PKPushRegistryDelegate protocol and in a method `pushRegistry(_:didReceiveIncomingPushWith:for:)` call `BMXCore.shared.pushRegistry(_:didReceiveIncomingPushWith:for:)` ([how to configure VoIP Push Notifications](https://developer.apple.com/library/archive/documentation/Performance/Conceptual/EnergyGuide-iOS/OptimizeVoIP.html)).
+The SDK is not configured to receive push notifications, so you do need to do that in your app (please use demo app as an example), once you done with that just implement PKPushRegistryDelegate protocol and in a method `pushRegistry(_:didReceiveIncomingPushWith:for:)` call `BMXCore.shared.registerPushKitToken(pushCredentials.token)` to register device's token and in `pushRegistry(_:didReceiveIncomingPushWith payload:for:)` call `BMXCall.shared.processCall(payload: payload)` to process an incoming call push notification ([how to configure VoIP Push Notifications](https://developer.apple.com/library/archive/documentation/Performance/Conceptual/EnergyGuide-iOS/OptimizeVoIP.html)).
 
 Also you need to conform BMXCallNotificationsDelegate to get callbacks functionality.
 ```
