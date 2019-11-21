@@ -1,6 +1,8 @@
 To become familiar with the ButterflyMX iOS SDK, review our demo app with basic functionality implemented.
 
 ## To get started with the sample app
+_Compatible with Xcode >= 11.2.1_
+
 1. Update the bundle identifier of the demo target
 2. Provide the ButterflyMX development team with your VoIP Services Certificate ([how to configure VoIP Push Notifications](https://developer.apple.com/library/archive/documentation/Performance/Conceptual/EnergyGuide-iOS/OptimizeVoIP.html))
 3. Get `ClientID` and `SecretID` from the ButterflyMX development team
