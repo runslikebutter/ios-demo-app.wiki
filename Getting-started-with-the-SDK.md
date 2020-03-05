@@ -93,9 +93,8 @@ BMXCore.shared.logoutUser()
 
 Starts the video preview of a call, so then you can answer or decline it.
 ```
-BMXCall.shared.previewCall(callGuid)
+BMXCall.shared.previewCall()
 ```
-The argument `callGuid` is a guid of a call you want to preview, usually it's a guid of a call received in BMXCallNotificationsDelegate's callback `callReceived`.
 
 _**NOTE:**_ To be able to see video preview, you need to conform `BMXCallDelegate` protocol using `BMXCall.shared.delegate`
 
@@ -159,4 +158,27 @@ BMXCall.shared.unmuteMic()
 ```
 BMXCall.shared.hideOutgoingVideo()
 BMXCall.shared.showOutgoingVideo()
+```
+
+### Call Kit
+
+When using CallKit you need to call `previewCall(autoAccept: true)` instead of `previewCall()` for answering, example: 
+
+```
+func provider(_ provider: CXProvider, perform action: CXAnswerCallAction) {
+   BMXCall.shared.previewCall(autoAccept: true)
+   action.fulfill()
+}
+```
+
+Also, you need to connect/disconnect audio device when audio session is activated/deactivated respectively:
+
+```
+func provider(_ provider: CXProvider, didActivate audioSession: AVAudioSession) {
+    BMXCall.shared.connectSoundDevice()
+}
+
+func provider(_ provider: CXProvider, didDeactivate audioSession: AVAudioSession) {
+    BMXCall.shared.disconnectSoundDevice()
+}
 ```
