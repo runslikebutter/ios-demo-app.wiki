@@ -53,7 +53,7 @@ extension AppDelegate: BMXCallNotificationsDelegate {
 
 ### User
 
-**1. OAuth 2.0 Authorization **
+**1. OAuth 2.0 Authorization**
 ```
 let auth = BMXAuthProvider(secret: "", clientID: "")
 
