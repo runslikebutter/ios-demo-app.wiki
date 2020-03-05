@@ -162,7 +162,7 @@ BMXCall.shared.showOutgoingVideo()
 
 ### Call Kit
 
-When using CallKit you need to call `previewCall(autoAccept: true)` instead of `previewCall()` for answering, example: 
+When using CallKit you need to call `previewCall(autoAccept: true)` instead of `previewCall()` and `answerCall()` for answering, example: 
 
 ```
 func provider(_ provider: CXProvider, perform action: CXAnswerCallAction) {
