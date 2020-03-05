@@ -23,13 +23,10 @@ pod 'BMXCall'
 **2. Initialize the SDK each time the app starts.**
 
 ```
-let auth = BMXAuthProvider(secret: "secret id", clientID: "client id")
 let env = BMXEnvironment(backendEnvironment: .development)
 
-BMXCore.shared.configure(withEnvironment: env, andAuthProvider: auth)
+BMXCore.shared.configure(withEnvironment: env)
 ```
-
-The parameters passed here are `BMXAuthProvider` and `BMXEnvironment` objects, which should include the secret id, client id, and the environment (development or production).
 
 **3. Once the SDK is initialized and configured, you will want to configure call push notifications.**
 
@@ -56,14 +53,29 @@ extension AppDelegate: BMXCallNotificationsDelegate {
 
 ### User
 
-**1. Login an user**
+**1. OAuth 2.0 Authorization **
 ```
-BMXCore.shared.loginUser(email: email, password: password) { result in
+let auth = BMXAuthProvider(secret: "", clientID: "")
+
+BMXCore.shared.authorize(authProvider: auth, callbackURL: URL(string: "demoapp://test")!, viewController: self) { result in
     switch result {
     case .error(let error):
-        break
     case .success(let user):
-        break
+    }
+}
+```
+
+SDK implements OAuth 2.0  protocol for authorization, the arguments you need to pass here is the `BMXAuthProvider ` object, which should include the secret id and client id, callback URL and view controller which will present modal view controller with login form.
+
+If you have your own OAuth 2.0 implementation you can call the method without `callbackURL` and `viewController` arguments, but the BMXAuthProvider object should contain `accessToken` and `refreshToken`.
+
+```
+let auth = BMXAuthProvider(secret: "", clientID: "", accessToken: "", refreshToken: "")
+
+BMXCore.shared.authorize(authProvider: auth) { result in
+    switch result {
+    case .error(let error):
+    case .success(let user):
     }
 }
 ```
