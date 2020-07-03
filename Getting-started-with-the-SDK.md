@@ -86,7 +86,7 @@ Once user is logged in, you can fetch user's info using `BMXUser.shared.getUser(
 
 If you do not use your own server to send push notifications you might need to register device tokens on ButterflyMX's server:
 
-### BMXCore <= v1.0.9
+** BMXCore <= v1.0.9
 
 Only VoIP token can be registered by calling:
 ```
@@ -94,7 +94,7 @@ let voipToken = "testVoipToken"
 BMXCore.shared.registerPushKitToken(voipToken, apnsSandbox: true)
 ```
 
-### BMXCore > 1.0.9
+** BMXCore > 1.0.9
 
 Both VoIP and/or Alert token can be registered by calling:
 
