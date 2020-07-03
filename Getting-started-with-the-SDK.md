@@ -84,7 +84,20 @@ Once user is logged in, you can fetch user's info using `BMXUser.shared.getUser(
 
 **2. Device registration**
 
-If you do not use your own server to send push notifications you might need to register device tokens on ButterflyMX's server (VoIP or alert):
+If you do not use your own server to send push notifications you might need to register device tokens on ButterflyMX's server:
+
+### BMXCore <= v1.0.9
+
+Only VoIP token can be registered by calling:
+```
+let voipToken = "testVoipToken"
+BMXCore.shared.registerPushKitToken(voipToken, apnsSandbox: true)
+```
+
+### BMXCore > 1.0.9
+
+Both VoIP and/or Alert token can be registered by calling:
+
 ```
 let alertToken = PushNotificationToken.alert(token: "testAlertToken")
 let voipToken = PushNotificationToken.voip(token: "testVoipToken")
@@ -102,7 +115,7 @@ In this case only the VoIP token will be updated.
 ```
 BMXCore.shared.logoutUser(completion:)
 ```
-Please note: calling `logoutUser(completion:)` will deregister all your device tokens so you won't receive any of push notifications.
+Please note(only with BMXCore version > 1.0.9): calling `logoutUser(completion:)` will deregister all your device tokens so you won't receive any of push notifications.
 
 ### Calls
 
