@@ -64,7 +64,7 @@ In Xcode 12 a class/struct in the framework can not has the same name as the fra
 ```
 let env = BMXEnvironment(backendEnvironment: .development)
 
-BMXCore.shared.configure(withEnvironment: env)
+BMXCoreKit.shared.configure(withEnvironment: env)
 ```
 
 **3. Once the SDK is initialized and configured, you will want to configure call push notifications.**
@@ -73,7 +73,7 @@ BMXCore.shared.configure(withEnvironment: env)
 BMXCallKit.shared.delegate = self
 ```
 
-The SDK is not configured to receive push notifications, so you do need to do that in your app (please use demo app as an example), once you done with that just implement PKPushRegistryDelegate protocol and in a method `pushRegistry(_:didReceiveIncomingPushWith:for:)` call `BMXCore.shared.registerPushKitToken(pushCredentials.token)` to register device's token and in `pushRegistry(_:didReceiveIncomingPushWith payload:for:)` call `BMXCallKit.shared.processCall(payload: payload)` to process an incoming call push notification ([how to configure VoIP Push Notifications](https://developer.apple.com/library/archive/documentation/Performance/Conceptual/EnergyGuide-iOS/OptimizeVoIP.html)).
+The SDK is not configured to receive push notifications, so you do need to do that in your app (please use demo app as an example), once you done with that just implement PKPushRegistryDelegate protocol and in a method `pushRegistry(_:didReceiveIncomingPushWith:for:)` call `BMXCoreKit.shared.registerPushKitToken(pushCredentials.token)` to register device's token and in `pushRegistry(_:didReceiveIncomingPushWith payload:for:)` call `BMXCallKit.shared.processCall(payload: payload)` to process an incoming call push notification ([how to configure VoIP Push Notifications](https://developer.apple.com/library/archive/documentation/Performance/Conceptual/EnergyGuide-iOS/OptimizeVoIP.html)).
 
 Also you need to conform BMXCallDelegate to get callbacks functionality.
 ```
@@ -96,7 +96,7 @@ extension AppDelegate: BMXCallDelegate {
 ```
 let auth = BMXAuthProvider(secret: "", clientID: "")
 
-BMXCore.shared.authorize(authProvider: auth, callbackURL: URL(string: "demoapp://test")!, viewController: self) { result in
+BMXCoreKit.shared.authorize(authProvider: auth, callbackURL: URL(string: "demoapp://test")!, viewController: self) { result in
     switch result {
     case .error(let error):
     case .success(let user):
