@@ -70,16 +70,16 @@ BMXCore.shared.configure(withEnvironment: env)
 **3. Once the SDK is initialized and configured, you will want to configure call push notifications.**
 
 ```
-BMXCall.shared.notificationsDelegate = self
+BMXCallKit.shared.delegate = self
 ```
 
-The SDK is not configured to receive push notifications, so you do need to do that in your app (please use demo app as an example), once you done with that just implement PKPushRegistryDelegate protocol and in a method `pushRegistry(_:didReceiveIncomingPushWith:for:)` call `BMXCore.shared.registerPushKitToken(pushCredentials.token)` to register device's token and in `pushRegistry(_:didReceiveIncomingPushWith payload:for:)` call `BMXCall.shared.processCall(payload: payload)` to process an incoming call push notification ([how to configure VoIP Push Notifications](https://developer.apple.com/library/archive/documentation/Performance/Conceptual/EnergyGuide-iOS/OptimizeVoIP.html)).
+The SDK is not configured to receive push notifications, so you do need to do that in your app (please use demo app as an example), once you done with that just implement PKPushRegistryDelegate protocol and in a method `pushRegistry(_:didReceiveIncomingPushWith:for:)` call `BMXCore.shared.registerPushKitToken(pushCredentials.token)` to register device's token and in `pushRegistry(_:didReceiveIncomingPushWith payload:for:)` call `BMXCallKit.shared.processCall(payload: payload)` to process an incoming call push notification ([how to configure VoIP Push Notifications](https://developer.apple.com/library/archive/documentation/Performance/Conceptual/EnergyGuide-iOS/OptimizeVoIP.html)).
 
-Also you need to conform BMXCallNotificationsDelegate to get callbacks functionality.
+Also you need to conform BMXCallDelegate to get callbacks functionality.
 ```
-extension AppDelegate: BMXCallNotificationsDelegate {
+extension AppDelegate: BMXCallDelegate {
     func callReceived(_ call: Call) {
-        // call is received, now you can preview call using `BMXCall.shared.previewCall` and `call.guid`
+        // call is received, now you can preview call using `BMXCallKit.shared.previewCall` and `call.guid`
     }
 
     func callCanceled(_ call: Call, reason: CallCancelReason) {
@@ -111,7 +111,7 @@ If you have your own OAuth 2.0 implementation you can call the method without `c
 ```
 let auth = BMXAuthProvider(secret: "", clientID: "", accessToken: "", refreshToken: "")
 
-BMXCore.shared.authorize(authProvider: auth) { result in
+BMXCoreKit.shared.authorize(authProvider: auth) { result in
     switch result {
     case .error(let error):
     case .success(let user):
@@ -129,19 +129,19 @@ Both VoIP and/or Alert token can be registered by calling:
 ```
 let alertToken = PushNotificationToken.alert(token: "testAlertToken")
 let voipToken = PushNotificationToken.voip(token: "testVoipToken")
-BMXCore.shared.registerDevice(with: alert, voip, apnsSandbox: false) { result in }
+BMXCoreKit.shared.registerDevice(with: alert, voip, apnsSandbox: false) { result in }
 ```
 The method receives variadic parameter, so you can pass one or multiple tokens at once.
 After tokens are registered, you can updated them by calling:
 let newVoipToken = PushNotificationToken.voip(token: "newTestVoipToken")
 ```
-BMXCore.shared.updateDevice(with: voip, apnsSandbox: false) { result in }
+BMXCoreKit.shared.updateDevice(with: voip, apnsSandbox: false) { result in }
 ```
 In this case only the VoIP token will be updated.
 
 **3. Logout an user**
 ```
-BMXCore.shared.logoutUser(completion:)
+BMXCoreKit.shared.logoutUser(completion:)
 ```
 Calling `logoutUser(completion:)` will deregister all your device tokens so you won't receive any of push notifications.
 
@@ -151,10 +151,10 @@ Calling `logoutUser(completion:)` will deregister all your device tokens so you 
 
 Starts the video preview of a call, so then you can answer or decline it.
 ```
-BMXCall.shared.previewCall()
+BMXCallKit.shared.previewCall()
 ```
 
-_**NOTE:**_ To be able to see video preview, you need to conform `BMXCallDelegate` protocol using `BMXCall.shared.delegate`
+_**NOTE:**_ To be able to see video preview, you need to conform `BMXCallDelegate` protocol using `BMXCallKit.shared.delegate`
 
 Example:
 ```
@@ -176,46 +176,46 @@ extension IncomingCallViewController: BMXCallDelegate {
 
 **2. Get current call info**
 
-Once you executed preview call, you can get it's info using `BMXCall.shared.activeCall` property.
+Once you executed preview call, you can get it's info using `BMXCallKit.shared.activeCall` property.
 
 **3. Answer call**
 
 Before mic/camera enabling you have to answer the call.
 
 ```
-BMXCall.shared.answerCall()
+BMXCallKit.shared.answerCall()
 ```
 
 **4. Decline  call**
 
 ```
-BMXCall.shared.declineCall()
+BMXCallKit.shared.declineCall()
 ```
 
 **5. Hangup call**
 
 ```
-BMXCall.shared.hangupCall()
+BMXCallKit.shared.hangupCall()
 ```
 
 **6. Open door**
 
 ```
-BMXCall.shared.openDoor()
+BMXCallKit.shared.openDoor()
 ```
 
 **7. Mute/unmute microphone**
 
 ```
-BMXCall.shared.muteMic()
-BMXCall.shared.unmuteMic()
+BMXCallKit.shared.muteMic()
+BMXCallKit.shared.unmuteMic()
 ```
 
 **8. Disable/enable camera**
 
 ```
-BMXCall.shared.hideOutgoingVideo()
-BMXCall.shared.showOutgoingVideo()
+BMXCallKit.shared.hideOutgoingVideo()
+BMXCallKit.shared.showOutgoingVideo()
 ```
 
 ### Call Kit
@@ -224,7 +224,7 @@ When using CallKit you need to call `previewCall(autoAccept: true)` instead of `
 
 ```
 func provider(_ provider: CXProvider, perform action: CXAnswerCallAction) {
-   BMXCall.shared.previewCall(autoAccept: true)
+   BMXCallKit.shared.previewCall(autoAccept: true)
    action.fulfill()
 }
 ```
@@ -233,10 +233,10 @@ Also, you need to connect/disconnect audio device when audio session is activate
 
 ```
 func provider(_ provider: CXProvider, didActivate audioSession: AVAudioSession) {
-    BMXCall.shared.connectSoundDevice()
+    BMXCallKit.shared.connectSoundDevice()
 }
 
 func provider(_ provider: CXProvider, didDeactivate audioSession: AVAudioSession) {
-    BMXCall.shared.disconnectSoundDevice()
+    BMXCallKit.shared.disconnectSoundDevice()
 }
 ```
