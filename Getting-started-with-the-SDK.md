@@ -45,12 +45,12 @@ end
 **Possible issues:**
 
 1. "No such module `BMXCore` or `BMXCall`" compile error when building for simulator.
-Xcode tries to find new arm64 arch for simulators in sdk but for now we do not support it, to fix the error you need to exclude arm64 arch for simulator sdk in the projects target build settings like on the image below.
+Xcode tries to find new arm64 arch for simulators in sdk but for now we do not support it, to fix the error you need to exclude arm64 arch for simulator sdk in the projects target build settings.
 
 2. "`BMXCall` does not contain bitcode. You must rebuild it with bitcode enabled"
 `BMXCall` does not support bitcode, disable Bitcode target build settings.
 
-3. Module `BMXCore` has no member named `shared`, Module `BMXCall` has no member named `shared`.
+3. "Module `BMXCore` has no member named `shared`, Module `BMXCall` has no member named `shared`."
 In Xcode 12 a class/struct in the framework can not has the same name as the framework, so
 `BMXCore` class was renamed to `BMXCoreKit`
 `BMXCall` class was renamed to `BMXCallKit`
