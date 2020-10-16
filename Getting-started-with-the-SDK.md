@@ -20,7 +20,7 @@ Simulator - x86_64
 
 ```
 pod 'BMXCall', '~> 1.0.13'
-pod 'Japx/CodableAlamofire', :git => '<https://github.com/runslikebutter/Japx>'
+pod 'Japx/CodableAlamofire', :git => 'https://github.com/runslikebutter/Japx'
 ```
 
 Until `Japx/CodableAlamofire` BMX dependency original repo is not updated with support of XCFramework you must use our fork with a fix.
@@ -52,6 +52,7 @@ Xcode tries to find new arm64 arch for simulators in sdk but for now we do not s
 3. "Module `BMXCore` has no member named `shared`, Module `BMXCall` has no member named `shared`."
 In Xcode 12 a class/struct in the framework can not has the same name as the framework, so
 `BMXCore` class was renamed to `BMXCoreKit`
+
 `BMXCall` class was renamed to `BMXCallKit`
 
 ## Initialization
