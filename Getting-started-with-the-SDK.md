@@ -223,7 +223,8 @@ extension IncomingCallViewController: BMXCallDelegate {
 
 Once you executed preview call, you can get it's info using `BMXCallKit.shared.activeCall` property. 
 
-**4. Answer call **
+**4. Answer call**
+
 NOTE: No need to call this method in case you called `BMXCallKit.shared.previewCall(autoAccept: true)` with autoAccept: true
 
 Before mic/camera enabling you have to answer the call.
