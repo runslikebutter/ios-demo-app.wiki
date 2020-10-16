@@ -246,6 +246,7 @@ BMXCallKit.shared.hangupCall()
 ```
 
 **7. Open door**
+NOTE: This will work only when a call is active, if the call in not active to open door use different method `BMXDoor.shared.openDoor()`
 
 ```
 BMXCallKit.shared.openDoor()
@@ -287,3 +288,31 @@ func provider(_ provider: CXProvider, didDeactivate audioSession: AVAudioSession
     BMXCallKit.shared.disconnectSoundDevice()
 }
 ```
+
+### Door opening
+
+There are two scenarios when:
+
+**1. Call is active**
+
+As was described above in "Calls" section #7 - call `BMXCallKit.shared.openDoor()` to open door.
+
+**2. No active call**
+
+Pass `tenant` and `panel` that you actually want to unlock to the method:
+```
+BMXDoor.shared.openDoor(panel:, tenant:, completion: { result in
+   switch result {
+      case .success():
+                
+      case .failure(let error):
+               
+   }
+})
+```
+
+To get list of tenants and panels use methods respectively:
+
+`BMXUser.shared.getTenants()`
+
+`BMXUser.shared.getPanels(from tenant: TenantModel)`
