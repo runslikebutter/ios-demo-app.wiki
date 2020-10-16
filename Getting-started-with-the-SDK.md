@@ -124,7 +124,7 @@ BMXCoreKit.shared.authorize(withAuthProvider: auth) { result in
 
 Once user is logged in, you can fetch user's info using `BMXUser.shared.getUser()` method, otherwise it will return `nil`.
 
-**2. Device registration (not recomended)**
+**2. Device registration (Optional)**
 
 If you do not use your own server to distribute push notifications you might use ButterflyMX as APNS provider, for that you would need to register device tokens on ButterflyMX's server:
 Both VoIP and/or Alert token can be registered by calling:
