@@ -125,6 +125,14 @@ BMXCoreKit.shared.authorize(withAuthProvider: auth) { result in
 }
 ```
 
+Also, you should pass the final callback url back to BMXCoreKit using `BMXCoreKit.shared.handle(url: URL)` from you app delegate like this:
+```
+func application(_ app: UIApplication, open url: URL, options: [UIApplication.OpenURLOptionsKey: Any] = [:]) -> Bool {
+    BMXCoreKit.shared.handle(url: url)
+    return true
+}
+```
+
 Once user is logged in, you can fetch user's info using `BMXUser.shared.getUser()` method, otherwise it will return `nil`.
 
 **2. Device registration (Optional)**
