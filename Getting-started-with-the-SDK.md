@@ -19,6 +19,7 @@ Simulator - x86_64
 1. To integrate BMXCall and BMXCore XCFrameworks into your Xcode project using CocoaPods, specify it in your Podfile:
 
 ```
+use_frameworks!
 pod 'BMXCall', '~> 1.0.13'
 pod 'Japx/CodableAlamofire', :git => 'https://github.com/runslikebutter/Japx'
 ```
