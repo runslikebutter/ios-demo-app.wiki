@@ -62,6 +62,7 @@ In Xcode 12 a class/struct in the framework can not has the same name as the fra
 **1. Add the following import statement:**
 
 ```
+import BMXCore
 import BMXCall
 ```
 
