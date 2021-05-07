@@ -225,7 +225,7 @@ extension IncomingCallViewController: BMXCallDelegate {
         self.incomingView = video
     }
 		
-    func outgoingVideoStarted(video: UIView) -> UIView? {
+    func outgoingVideoStarted(video: UIView) -> CGSize? {
         self.selfVideoView.addSubview(video)
         return self.selfVideoView
     }
