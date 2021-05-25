@@ -246,7 +246,7 @@ Before mic/camera enabling you have to answer the call.
 BMXCallKit.shared.answerCall()
 ```
 
-**5. Decline/Hangup call **
+**5. Decline/Hangup call**
 
 ```
 BMXCallKit.shared.endCall()
