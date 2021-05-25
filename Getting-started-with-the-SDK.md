@@ -246,33 +246,27 @@ Before mic/camera enabling you have to answer the call.
 BMXCallKit.shared.answerCall()
 ```
 
-**5. Decline call**
+**5. Decline/Hangup call **
 
 ```
-BMXCallKit.shared.declineCall()
+BMXCallKit.shared.endCall()
 ```
 
-**6. Hangup call**
-
-```
-BMXCallKit.shared.hangupCall()
-```
-
-**7. Open door**
+**6. Open door**
 NOTE: This will work only when a call is active, if the call in not active to open door use different method `BMXDoor.shared.openDoor()`
 
 ```
 BMXCallKit.shared.openDoor()
 ```
 
-**8. Mute/unmute microphone**
+**7. Mute/unmute microphone**
 
 ```
 BMXCallKit.shared.muteMic()
 BMXCallKit.shared.unmuteMic()
 ```
 
-**9. Disable/enable camera**
+**8. Disable/enable camera**
 
 ```
 BMXCallKit.shared.hideOutgoingVideo()
