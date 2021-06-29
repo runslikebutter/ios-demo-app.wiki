@@ -19,3 +19,7 @@ unreigster a Webhook by using a tennant Id and the Webhook Id.
 The APIs in the list below are removed from the SDK 2.0.0
 * registerDevice
 * updateDevice
+
+### BMXCall
+#### Version 1.0.16 (2021-06-25)
+fix: unregister pjsip account when logging out
