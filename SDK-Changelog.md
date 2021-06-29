@@ -2,12 +2,12 @@
 
 -----
 
-### 2.0.0 (2021-06-25)
+### Version 2.0.0 (2021-06-25)
 
 #### Add new APIs
 * registerWebhook
 
-register a new Webhook for a unit. If the url for the Webhook is registered already, we don't register the duplicated Webhook.
+register a new Webhook for a unit. If the URL for the Webhook is registered already, the API just uses the existed Webhook without registering a duplicated Webhook.
 
 * unregisterWebhook
 
