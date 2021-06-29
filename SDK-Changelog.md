@@ -15,6 +15,6 @@ unreigster a Webhook by using a tennant Id and the Webhook Id.
 
 #### Breaking changes
 
-The APIs in the list below are removed from SDK
+The APIs in the list below are removed from the SDK 2.0.0
 * registerDevice
 * updateDevice
