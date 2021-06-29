@@ -2,9 +2,8 @@
 
 -----
 
-### Version 2.0.0 (2021-06-25)
-
-#### BMXCore
+### BMXCore
+#### Version 2.0.0 (2021-06-25)
 
 ##### Add new APIs
 * registerWebhook
