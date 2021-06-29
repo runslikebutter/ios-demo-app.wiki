@@ -4,7 +4,9 @@
 
 ### Version 2.0.0 (2021-06-25)
 
-#### Add new APIs
+#### BMXCore
+
+##### Add new APIs
 * registerWebhook
 
 register a new Webhook for a unit. If the URL for the Webhook is registered already, the API just uses the existed Webhook without registering a duplicated Webhook.
@@ -13,7 +15,7 @@ register a new Webhook for a unit. If the URL for the Webhook is registered alre
 
 unreigster a Webhook by using a tennant Id and the Webhook Id.
 
-#### Breaking changes
+##### Breaking changes
 
 The APIs in the list below are removed from the SDK 2.0.0
 * registerDevice
