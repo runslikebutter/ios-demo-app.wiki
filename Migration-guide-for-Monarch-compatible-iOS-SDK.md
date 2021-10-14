@@ -25,9 +25,9 @@ func updateCameraControlStatus()
 
 ### You may need to use IncomingCallUIInputs.delegate for some functions
 
-* for updateSpeakerControlStatus function, you need to check IncomingCallUIInputs.delegate?.speakerEnabled
-* for updateMicrophoneControlStatus function, you need to check IncomingCallUIInputs.delegate?.micEnabled
-* for updateCameraControlStatus function, you need to check IncomingCallUIInputs.delegate?.cameraEnabled
+* for `updateSpeakerControlStatus` function, you need to check `IncomingCallUIInputs.delegate?.speakerEnabled`
+* for `updateMicrophoneControlStatus` function, you need to check `IncomingCallUIInputs.delegate?.micEnabled`
+* for `updateCameraControlStatus` function, you need to check `IncomingCallUIInputs.delegate?.cameraEnabled`
 
 Please check the demo app for more details.
 
