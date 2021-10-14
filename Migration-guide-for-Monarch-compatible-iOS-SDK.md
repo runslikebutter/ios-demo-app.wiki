@@ -1,3 +1,6 @@
+## Introduction
+We updated our SDK with the multiple video call providers support. The provider is chosen based on the software installed on an Intercom. SDK automatically identifies the source of the call and handles the processing for the SDK users. Users only need to a pass call id retrieved from Push Notification to the SDK just like before.
+
 Below is the steps to migrate to Monarch compatible SDK BMXCall 2.0.0
 
 ## Stop using BMXCallKit.delegate
