@@ -5,7 +5,7 @@ Since BMXCallKit 2.0.0 stops supporting BMXCallDelegate, you need to stop using 
 
 ## Use IncomingCallUIInputs
 
-1. Make the UIViewController which is in charge of your video call views conform to BMXCall.IncomingCallUIInputs
+1. Make the UIViewController which is in charge of the presentation of your video call views conform to BMXCall.IncomingCallUIInputs
 2. Implement the BMXCall.IncomingCallUIInputs protocol functions
 ```Swift
 func setupWaitingForAnsweringCallUI()    
