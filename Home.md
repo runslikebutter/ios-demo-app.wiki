@@ -10,6 +10,8 @@ See also
 
 * [Using sample iOS app](https://github.com/runslikebutter/ios-demo-app/wiki/Use-the-Sample-App) for more information about the iOS sample app.
 
+* [Migration guide for Monarch compatible iOS SDK](https://github.com/runslikebutter/ios-demo-app/wiki/Migration-guide-for-Monarch-compatible-iOS-SDK)
+
 ## After you get those up and running, check out
 
 * [SDK Guide](https://github.com/runslikebutter/ios-demo-app/wiki/Getting-started-with-the-SDK)
