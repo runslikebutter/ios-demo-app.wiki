@@ -31,7 +31,7 @@ func updateCameraControlStatus()
 
 Please check the demo app for more details.
 
-## pass the UIViewController as incomingCallPresenter to the new BMXCallKit.processCall
+## Pass the UIViewController as the incomingCallPresenter parameter to the new BMXCallKit.processCall
 ```Swift
 public func processCall(guid: String,
                             callType: CallType = .callkit,
