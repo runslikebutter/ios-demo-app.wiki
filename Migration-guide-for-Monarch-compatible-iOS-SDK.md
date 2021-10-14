@@ -23,9 +23,15 @@ func updateMicrophoneControlStatus()
 func updateCameraControlStatus()
 ```
 
+### You may need to use IncomingCallUIInputs.delegate for some functions
+
+* for updateSpeakerControlStatus function, you need to check IncomingCallUIInputs.delegate?.speakerEnabled
+* for updateMicrophoneControlStatus function, you need to check IncomingCallUIInputs.delegate?.micEnabled
+* for updateCameraControlStatus function, you need to check IncomingCallUIInputs.delegate?.cameraEnabled
+
 Please check the demo app for more details.
 
-3. pass the UIViewController as incomingCallPresenter to the new BMXCallKit.processCall
+## pass the UIViewController as incomingCallPresenter to the new BMXCallKit.processCall
 ```Swift
 public func processCall(guid: String,
                             callType: CallType = .callkit,
