@@ -22,6 +22,9 @@ func updateSpeakerControlStatus()
 func updateMicrophoneControlStatus()
 func updateCameraControlStatus()
 ```
+
+Please check the demo app for more details.
+
 3. pass the UIViewController as incomingCallPresenter to the new BMXCallKit.processCall
 ```Swift
 public func processCall(guid: String,
