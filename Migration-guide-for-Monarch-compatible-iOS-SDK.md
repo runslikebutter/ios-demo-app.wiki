@@ -4,7 +4,7 @@ We updated our SDK with the multiple video call providers support. The provider 
 Below is the steps to migrate to Monarch compatible SDK BMXCall 2.0.0
 
 ## Stop using BMXCallKit.delegate
-Since BMXCallKit 2.0.0 stops supporting BMXCallDelegate, you need to stop using BMXCallKit.delegate and use IncomingCallUIInputs instead.
+Since BMXCallKit 2.0.0 stops supporting BMXCallDelegate, you need to stop using BMXCallKit.delegate and use IncomingCallUIInputs and CallStatusDelegate instead.
 
 ## Use IncomingCallUIInputs and CallStatusDelegate
 
