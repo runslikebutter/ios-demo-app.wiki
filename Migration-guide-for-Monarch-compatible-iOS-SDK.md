@@ -22,14 +22,11 @@ func updateSpeakerControlStatus()
 func updateMicrophoneControlStatus()
 func updateCameraControlStatus()
 ```
-
+3. Implement the CallStatusDelegate protocol functions
 ```Swift
 func callConnected()
-    
 func callAccepted(from call: Call, usingCallKit: Bool)
-
 func callCanceled(callId: String, reason: CallCancelReason, usingCallKit: Bool)
-    
 func callEnded(callId: String, usingCallKit: Bool)
 ```
 
