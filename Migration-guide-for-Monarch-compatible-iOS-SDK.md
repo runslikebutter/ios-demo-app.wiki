@@ -6,15 +6,12 @@ Below is the steps to migrate to Monarch compatible SDK BMXCall 2.0.0
 ## Stop using BMXCallKit.delegate
 Since BMXCallKit 2.0.0 stops supporting BMXCallDelegate, you need to stop using BMXCallKit.delegate and use IncomingCallUIInputs instead.
 
-## Use IncomingCallUIInputs
+## Use IncomingCallUIInputs and CallStatusDelegate
 
 1. Make the UIViewController which is in charge of the presentation of your video call views conform to BMXCall.IncomingCallUIInputs
 2. Implement the BMXCall.IncomingCallUIInputs protocol functions
 ```Swift
 func setupWaitingForAnsweringCallUI()    
-func handleCallConnected()
-func handleCallEnded(guid: String, usingCallKit: Bool)
-func handleCallAccepted(from call: Call, usingCallKit: Bool)
     
 func getInputVideoViewSize() -> CGSize
 func getOutputVideoViewSize() -> CGSize
@@ -24,6 +21,16 @@ func displayOutgoingVideo(from view: UIView)
 func updateSpeakerControlStatus()
 func updateMicrophoneControlStatus()
 func updateCameraControlStatus()
+```
+
+```Swift
+func callConnected()
+    
+func callAccepted(from call: Call, usingCallKit: Bool)
+
+func callCanceled(callId: String, reason: CallCancelReason, usingCallKit: Bool)
+    
+func callEnded(callId: String, usingCallKit: Bool)
 ```
 
 ### You may need to use IncomingCallUIInputs.delegate for some functions
