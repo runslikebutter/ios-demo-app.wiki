@@ -38,10 +38,11 @@ func callEnded(callId: String, usingCallKit: Bool)
 
 Please check the demo app for more details.
 
-## Pass the UIViewController as the incomingCallPresenter parameter to the new BMXCallKit.processCall
+## Set BMXCallKit.shared.incomingCallPresenter and BMXCallKit.shared.callStatusDelegate
+
+## Call BMXCallKit.processCall
 ```Swift
 public func processCall(guid: String,
                             callType: CallType = .callkit,
-                            incomingCallPresenter: IncomingCallUIInputs,
                             completion: @escaping (Result<Call, BMXCore.ServiceError>) -> Void)
 ```
