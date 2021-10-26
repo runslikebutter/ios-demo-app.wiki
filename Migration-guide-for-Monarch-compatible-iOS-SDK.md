@@ -39,6 +39,7 @@ func callEnded(callId: String, usingCallKit: Bool)
 Please check the demo app for more details.
 
 ## Set BMXCallKit.shared.incomingCallPresenter and BMXCallKit.shared.callStatusDelegate
+You need to set BMXCallKit.shared.incomingCallPresenter and BMXCallKit.shared.callStatusDelegate before you call BMXCallKit.processCall.
 
 ## Call BMXCallKit.processCall
 ```Swift
