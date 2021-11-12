@@ -14,7 +14,7 @@ See also
 
 ## After you get those up and running, check out
 
-* [Installation guide for the new Intercom Application](https://github.com/runslikebutter/ios-demo-app/wiki/Updating-Testing-Application-to-the-new-Monarch-Intercom)
+* [Monarch Installation Guide](https://github.com/runslikebutter/ios-demo-app/wiki/Updating-Testing-Application-to-the-new-Monarch-Intercom) for the new intercom application
 * [SDK Guide](https://github.com/runslikebutter/ios-demo-app/wiki/Getting-started-with-the-SDK)
 * [SDK Documentation Updates](https://github.com/runslikebutter/ios-demo-app/wiki/SDK-Documentation-Updates) for updates to the SDK documentation
 
