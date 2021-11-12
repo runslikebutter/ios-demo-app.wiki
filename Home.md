@@ -12,10 +12,9 @@ See also
 
 * [Migration guide for Monarch compatible iOS SDK](https://github.com/runslikebutter/ios-demo-app/wiki/Migration-guide-for-Monarch-compatible-iOS-SDK)
 
-* [Installation guide for the new Intercom Application](https://github.com/runslikebutter/ios-demo-app/wiki/Updating-Testing-Application-to-the-new-Monarch-Intercom)
-
 ## After you get those up and running, check out
 
+* [Installation guide for the new Intercom Application](https://github.com/runslikebutter/ios-demo-app/wiki/Updating-Testing-Application-to-the-new-Monarch-Intercom)
 * [SDK Guide](https://github.com/runslikebutter/ios-demo-app/wiki/Getting-started-with-the-SDK)
 * [SDK Documentation Updates](https://github.com/runslikebutter/ios-demo-app/wiki/SDK-Documentation-Updates) for updates to the SDK documentation
 
