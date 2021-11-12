@@ -1,0 +1,30 @@
+# Installing Monarch
+## For Windows Computers and ButterflyMX Intercoms
+1. Download the [Windows installer here](https://monarch-np-util.s3.amazonaws.com/artifacts/monarch-app-seeds/release/ButterflyMX+-+Monarch+Setup+0.171.5.exe)
+> Accept any security warnings (Working on resolving these!)
+2. Follow the normal Windows installation process 
+> The installer will usually put the Monarch app at a default location of C:\Users\<yourname>\AppData\Local\Programs\monarch-app\monarch-app.exe
+## For Mac Computers
+1. Download the [Mac application here](https://monarch-np-util.s3.amazonaws.com/artifacts/monarch-app-seeds/release/ButterflyMX+-+Monarch-0.171.5.dmg)
+> Follow the normal Mac installation process 
+
+
+# Configuring your Intercom's Setup
+1. Lookup and Re-use the same Panel ID (now Device ID)
+> This can be found in the ButterflyMX admin site or in the Butterfly.Settings.Wpf.exe application of the legacy intercom. 
+2. Start the new Monarch Application for the first time. It will load in full screen mode, so press "control+w" (PC) or "command+q" (Mac) to quite.
+3. You should see a screen for installers.
+![](https://drive.google.com/file/d/1CdJj6sE3o7c7Eq-jLOE9OfG2l0ysbRfW/view?usp=sharing)
+4. Long click and hold anywhere for 5 seconds.
+![](https://drive.google.com/file/d/1wTC1EsvaICZjAv5jdFbu4uezoxEa0vL8/view?usp=sharing)
+5. On this screen:
+> Get your Device ID from step 1 and fill it in.
+> Set your environment as Sandbox (Unless you know your test building is in our Production environment.)
+> Uncheck the “Building Installation” checkbox for a computer install. If you have a test device, ie a ButterflyMX intercom, leave this checked. 
+6. Press "Save and restart"
+
+The intercom should restart with your test building ready for use. If you encounter issues, please reach out to support@butterflymx.com. 
+ 
+
+
+
