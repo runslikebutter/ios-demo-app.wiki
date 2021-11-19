@@ -5,7 +5,7 @@
 2. Follow the normal Windows installation process 
 2a. The installer will usually put the Monarch app at a default location of C:\Users\<yourname>\AppData\Local\Programs\monarch-app\monarch-app.exe
 ## For Mac Computers
-1. Download the [Mac application here](https://monarch-np-util.s3.amazonaws.com/artifacts/monarch-app-seeds/release/ButterflyMX+-+Monarch-0.171.5.dmg)
+1. Download the [Mac application here](https://monarch-np-util.s3.amazonaws.com/artifacts/monarch-app-seeds/release/ButterflyMX+-+Monarch-1.8.1.dmg)
 > Follow the normal Mac installation process 
 
 
