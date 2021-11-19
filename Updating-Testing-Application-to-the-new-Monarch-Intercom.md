@@ -9,14 +9,15 @@
 > Follow the normal Mac installation process 
 
 
+
 # Configuring your Intercom's Setup
 1. Lookup and Re-use the same Panel ID (now Device ID)
 > This can be found in the ButterflyMX admin site or in the Butterfly.Settings.Wpf.exe application of the legacy intercom. 
 2. Start the new Monarch Application for the first time. It will load in full screen mode, so press "control+w" (PC) or "command+q" (Mac) to quite.
 3. You should see a screen for installers.
-![](https://drive.google.com/file/d/1CdJj6sE3o7c7Eq-jLOE9OfG2l0ysbRfW/view?usp=sharing)
+![](https://raw.githubusercontent.com/wiki/runslikebutter/ios-demo-app/images/monarch_install/image3.png)
 4. Long click and hold anywhere for 5 seconds.
-![](https://drive.google.com/file/d/1wTC1EsvaICZjAv5jdFbu4uezoxEa0vL8/view?usp=sharing)
+![](https://raw.githubusercontent.com/wiki/runslikebutter/ios-demo-app/images/monarch_install/image2.png)
 5. On this screen:
 > Get your Device ID from step 1 and fill it in.
 > Set your environment as Sandbox (Unless you know your test building is in our Production environment.)
