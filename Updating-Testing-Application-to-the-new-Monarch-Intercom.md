@@ -14,7 +14,7 @@
 1. Lookup and Re-use the same Panel ID (now Device ID)
 > This can be found in the ButterflyMX admin site or in the Butterfly.Settings.Wpf.exe application of the legacy intercom. 
 2. Start the new Monarch Application for the first time. 
-**NOTE: Thea application will load in full screen mode, so remember "control+w" (PC) or "command+q" (Mac) to quit.**
+**NOTE: The application will load in full screen mode, so remember "control+w" (PC) or "command+q" (Mac) to quit.**
 3. You should see a screen for installers.
 ![](https://raw.githubusercontent.com/wiki/runslikebutter/ios-demo-app/images/monarch_install/image3.png)
 4. Long click and hold anywhere for 5 seconds.
