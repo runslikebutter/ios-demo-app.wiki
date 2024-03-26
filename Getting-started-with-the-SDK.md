@@ -8,6 +8,9 @@ Before you install the SDK:
 
 ## Installation
 
+### SPM
+Please follow the [instructions](https://github.com/runslikebutter/butterflymx-sdk-ios/blob/main/README.md)
+
 ### CocoaPods
 
 CocoaPods is a dependency manager for Cocoa projects. For usage and installation instructions, visit their website.
