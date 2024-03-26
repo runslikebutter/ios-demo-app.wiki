@@ -47,9 +47,8 @@ Your credentials are attached to the specific environment (production/sandbox), 
 Make sure redirect URL is configured for your oAuth Application. It should be `demoapp://test`
 
 1. Download the sample app from the current (link to repo [https://github.com/runslikebutter/ios-demo-app](https://github.com/runslikebutter/ios-demo-app)) repository
-2. Using the command line navigate to the project folder and run `pod install`
-3. Open `ButterflyMX Demo.xcworkspace`
-4. Select `ButterflyMX Demo` project and set your company bundle identifier (Example: `com.companysite.demo.butterflymx.app`) and Team profile that has appropriate access to the developer portal
+2. Open `ButterflyMX Demo.xcodeproj`
+3. Select `ButterflyMX Demo` project and set your company bundle identifier (Example: `com.companysite.demo.butterflymx.app`) and Team profile that has appropriate access to the developer portal
 
     ![Using%20the%20Demo%20App%20ffaf40002acf4c48a996e74c088ebd62/Untitled%202.png](Using%20the%20Demo%20App%20ffaf40002acf4c48a996e74c088ebd62/Untitled%202.png)
 
